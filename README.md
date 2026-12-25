@@ -14,7 +14,7 @@ Simulate identity and access management for a small company.
 - [x] Installed Windows Server
 - [x] Configured a static IP address (10.0.2.10)
 - [x] Installed AD DS and created the lab.local domain
-- [ ] Create users and groups
+- [x] Create users and groups
 - [ ] Manage employee onboarding and offboarding
 
 ## Issues and solutions
@@ -25,3 +25,7 @@ Simulate identity and access management for a small company.
 ![IP-fixe](captures/02-ip-fixe.png)
 ![Create-Domain](captures/03-domaine-cree.png)
 ![ADDS-DNS](captures/04-adds-dns.png)
+![OU](captures/05-Organizational-unit.png)
+![USER-IT](captures/06-marie-group-it.png)
+![USER-RH](captures/07-paul-group-rh.png)
+![USER-Accounting](captures/08-julie-group-Accounting.png)
